@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find a Donor - Blood Donation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"><img src="images/logo.png.jpg" alt="Logo"> Blood Donation</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donor.html">Donor</a></li>
+        <li><a href="receiver.html" class="active">Receiver</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero receiver-hero">
+    <h1 class="floating">Find a Donor 🤝</h1>
+    <p class="floating">Search for blood donors in your city and save lives.</p>
+  </section>
+
+  <!-- Search Section -->
+  <section class="form-section">
+    <h2 class="floating">Search Donors</h2>
+    <form id="searchForm" class="floating">
+      <div class="form-group">
+        <label for="searchBlood">Blood Group:</label>
+        <select id="searchBlood">
+          <option value="">Any</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>O+</option>
+          <option>O-</option>
+          <option>AB+</option>
+          <option>AB-</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="searchCity">City:</label>
+        <input type="text" id="searchCity" placeholder="Enter city name">
+      </div>
+
+      <button type="submit" class="btn">Search</button>
+    </form>
+  </section>
+
+  <!-- ✅ Result Message -->
+  <section class="result-section">
+    <p id="resultMessage"></p>
+  </section>
+
+  <!-- Donors List -->
+  <section class="donor-list">
+    <div id="donorCards" class="cards"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Blood Donation | Made with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
