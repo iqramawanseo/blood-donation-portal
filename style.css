@@ -7,14 +7,14 @@
 }
 
 body {
-  background: #f8f9fa;
+  background: #fff7fb;
   color: #333;
   line-height: 1.6;
 }
 
 /* Navbar */
 header {
-  background: #e63946;
+  background: #c96b8b;
   color: #fff;
   position: sticky;
   top: 0;
@@ -59,7 +59,7 @@ header {
 }
 
 .nav-links a:hover {
-  color: #ffd166;
+  color: #ffe3ef;
 }
 
 /* Hero Section */
@@ -70,8 +70,8 @@ header {
   justify-content: center;
   align-items: center;
   text-align: center;
-  background: url('images/banner\ \(2\).jpg') no-repeat center center/cover;
-  color: #f50909;
+  background: linear-gradient(135deg, #ffe3ef, #f7c3d2);
+  color: #5a1c36;
   padding: 20px;
 }
 
@@ -89,7 +89,7 @@ header {
   display: inline-block;
   padding: 12px 25px;
   margin: 5px;
-  background: #e63946;
+  background: #c96b8b;
   color: #fff;
   border-radius: 25px;
   text-decoration: none;
@@ -97,7 +97,7 @@ header {
 }
 
 .hero-buttons .btn:hover {
-  background: #5f3c3c;
+  background: #a8516f;
 }
 
 /* Why Donate */
@@ -110,7 +110,7 @@ header {
 .why-donate h2 {
   font-size: 2.5rem;
   margin-bottom: 40px;
-  color: #e63946;
+  color: #c96b8b;
 }
 
 .cards {
@@ -143,7 +143,7 @@ header {
 footer {
   text-align: center;
   padding: 20px;
-  background: #e63946;
+  background: #c96b8b;
   color: #fff;
 }
 
@@ -173,7 +173,7 @@ footer {
 /* Donor Hero */
 .donor-hero {
   height: 20vh;
-  background: url('images/donor-bg.jpg') no-repeat center center/cover;
+  background: linear-gradient(135deg, #ffe3ef, #f3b3c8);
 }
 
 /* Form Section */
@@ -190,7 +190,7 @@ footer {
 .form-section h2 {
   text-align: center;
   margin-bottom: 20px;
-  color: #e63946;
+  color: #c96b8b;
 }
 
 .form-group {
@@ -215,7 +215,7 @@ button.btn {
   display: block;
   width: 100%;
   padding: 12px;
-  background: #e63946;
+  background: #c96b8b;
   border: none;
   border-radius: 25px;
   color: #fff;
@@ -225,7 +225,7 @@ button.btn {
 }
 
 button.btn:hover {
-  background: #d62828;
+  background: #a8516f;
 }
 
 #formMessage {
@@ -239,28 +239,28 @@ button.btn:hover {
 /* Receiver Hero */
 .receiver-hero {
   height: 30vh;
-  background: url('images/receiver-bg.jpg') no-repeat center center/cover;
+  background: linear-gradient(135deg, #ffe3ef, #f3b3c8);
 }
 
-/* Donor List Section */
-.donor-list {
+/* Product List Section */
+.product-list {
   padding: 40px 20px;
   text-align: center;
 }
 
-.donor-list h2 {
-  color: #e63946;
+.product-list h2 {
+  color: #c96b8b;
   margin-bottom: 20px;
 }
 
-#donorCards {
+#productCards {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
 }
 
-.donor-card {
+.product-card {
   background: #fff;
   border-radius: 12px;
   padding: 20px;
@@ -270,16 +270,16 @@ button.btn:hover {
   transition: transform 0.3s;
 }
 
-.donor-card:hover {
+.product-card:hover {
   transform: translateY(-10px);
 }
 
-.donor-card h3 {
-  color: #e63946;
+.product-card h3 {
+  color: #c96b8b;
   margin-bottom: 10px;
 }
 
-.donor-card p {
+.product-card p {
   margin: 5px 0;
 }
 
@@ -288,9 +288,9 @@ button.btn:hover {
 /* About Hero */
 .about-hero {
   height: 30vh;
-  background: url('images/about-bg.jpg') no-repeat center center/cover;
+  background: linear-gradient(135deg, #ffe3ef, #f3b3c8);
   text-align: center;
-  color: rgb(235, 8, 8);
+  color: #5a1c36;
 }
 
 /* About Section */
@@ -299,7 +299,7 @@ button.btn:hover {
   text-align: center;
 }
 .about-section h2 {
-  color: #e63946;
+  color: #c96b8b;
   margin: 20px 0 10px;
 }
 .about-section p {
@@ -315,7 +315,7 @@ button.btn:hover {
   text-align: center;
 }
 .steps h2 {
-  color: #e63946;
+  color: #c96b8b;
   margin-bottom: 20px;
 }
 .steps .cards {
@@ -338,7 +338,7 @@ button.btn:hover {
   text-align: center;
 }
 .team h2 {
-  color: #e63946;
+  color: #c96b8b;
   margin-bottom: 20px;
 }
 .team .cards {
@@ -412,12 +412,12 @@ button.btn:hover {
   text-align: center;
   background: #fff;
   padding: 30px 0;
-  color: #e63946;
+  color: #c96b8b;
   font-size: 1.8rem;
   font-weight: bold;
 }
 .countdown {
-  background: #e63946;
+  background: #c96b8b;
   color: #fff;
   text-align: center;
   padding: 20px;
