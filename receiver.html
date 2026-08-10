@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Discover Products - Luna Glow Cosmetics</title>
+  <title>Find a Donor - Blood Donation</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,11 +11,11 @@
   <!-- Navbar -->
   <header>
     <nav class="navbar">
-      <div class="logo">Luna Glow Cosmetics</div>
+      <div class="logo"><img src="images/logo.png.jpg" alt="Logo"> Blood Donation</div>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="donor.html">Shop</a></li>
-        <li><a href="receiver.html" class="active">Discover</a></li>
+        <li><a href="donor.html">Donor</a></li>
+        <li><a href="receiver.html" class="active">Receiver</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
@@ -23,28 +23,32 @@
 
   <!-- Hero -->
   <section class="hero receiver-hero">
-    <h1 class="floating">Find Your Perfect Match 💄</h1>
-    <p class="floating">Filter by category and concern to build your routine.</p>
+    <h1 class="floating">Find a Donor 🤝</h1>
+    <p class="floating">Search for blood donors in your city and save lives.</p>
   </section>
 
   <!-- Search Section -->
   <section class="form-section">
-    <h2 class="floating">Search Products</h2>
+    <h2 class="floating">Search Donors</h2>
     <form id="searchForm" class="floating">
       <div class="form-group">
-        <label for="searchCategory">Category:</label>
-        <select id="searchCategory">
+        <label for="searchBlood">Blood Group:</label>
+        <select id="searchBlood">
           <option value="">Any</option>
-          <option>Complexion</option>
-          <option>Lips</option>
-          <option>Eyes</option>
-          <option>Skincare Prep</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>O+</option>
+          <option>O-</option>
+          <option>AB+</option>
+          <option>AB-</option>
         </select>
       </div>
 
       <div class="form-group">
-        <label for="searchConcern">Concern:</label>
-        <input type="text" id="searchConcern" placeholder="Glow, hydration, long-wear">
+        <label for="searchCity">City:</label>
+        <input type="text" id="searchCity" placeholder="Enter city name">
       </div>
 
       <button type="submit" class="btn">Search</button>
@@ -56,14 +60,14 @@
     <p id="resultMessage"></p>
   </section>
 
-  <!-- Product List -->
-  <section class="product-list">
-    <div id="productCards" class="cards"></div>
+  <!-- Donors List -->
+  <section class="donor-list">
+    <div id="donorCards" class="cards"></div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <p>© 2025 Luna Glow Cosmetics | Made with ❤️</p>
+    <p>© 2025 Blood Donation | Made with ❤️</p>
   </footer>
 
   <script src="script.js"></script>
