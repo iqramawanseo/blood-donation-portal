@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop Essentials - Luna Glow Cosmetics</title>
+  <title>Become a Donor - Blood Donation</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,11 +11,11 @@
   <!-- Navbar -->
   <header>
     <nav class="navbar">
-      <div class="logo">Luna Glow Cosmetics</div>
+      <div class="logo"><img src="images/logo.png.jpg" alt="Logo"> Blood Donation</div>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="donor.html" class="active">Shop</a></li>
-        <li><a href="receiver.html">Discover</a></li>
+        <li><a href="donor.html" class="active">Donor</a></li>
+        <li><a href="receiver.html">Receiver</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
@@ -23,13 +23,13 @@
 
   <!-- Hero -->
   <section class="hero donor-hero">
-    <h1 class="floating">Join the Beauty Club 💌</h1>
-    <p class="floating">Tell us your glow goals and get tailored product updates.</p>
+    <h1 class="floating">Become a Donor 💉</h1>
+    <p class="floating">Fill out the form below and help save lives.</p>
   </section>
 
   <!-- Donor Form -->
   <section class="form-section">
-    <h2 class="floating">Beauty Club Sign-Up</h2>
+    <h2 class="floating">Donor Registration Form</h2>
 
     <!-- ⚡ Message ab form ke bilkul upar -->
     <p id="formMessage"></p>
@@ -41,35 +41,37 @@
       </div>
       
       <div class="form-group">
-        <label for="email">Email Address:</label>
-        <input type="email" id="email" placeholder="Enter your email">
+        <label for="age">Age:</label>
+        <input type="number" id="age" placeholder="Enter your age">
       </div>
 
       <div class="form-group">
-        <label for="skin">Skin Type:</label>
-        <select id="skin">
-          <option value="">Select skin type</option>
-          <option>Dry</option>
-          <option>Normal</option>
-          <option>Combination</option>
-          <option>Oily</option>
-          <option>Sensitive</option>
+        <label for="gender">Gender:</label>
+        <select id="gender">
+          <option value="">Select gender</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
         </select>
       </div>
 
       <div class="form-group">
-        <label for="category">Favorite Category:</label>
-        <select id="category">
-          <option value="">Select category</option>
-          <option>Complexion</option>
-          <option>Lips</option>
-          <option>Eyes</option>
-          <option>Skincare Prep</option>
+        <label for="blood">Blood Group:</label>
+        <select id="blood">
+          <option value="">Select blood group</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>O+</option>
+          <option>O-</option>
+          <option>AB+</option>
+          <option>AB-</option>
         </select>
       </div>
 
       <div class="form-group">
-        <label for="contact">Phone Number:</label>
+        <label for="contact">Contact Number:</label>
         <input type="text" id="contact" placeholder="Enter your phone number">
       </div>
 
@@ -84,7 +86,7 @@
 
   <!-- Footer -->
   <footer>
-    <p>© 2025 Luna Glow Cosmetics | Made with ❤️</p>
+    <p>© 2025 Blood Donation | Made with ❤️</p>
   </footer>
 
   <script src="script.js"></script>
